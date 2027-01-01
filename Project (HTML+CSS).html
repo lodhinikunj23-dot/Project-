@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MBA chai wala</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Verdana, sans-serif; background: #f2f9f8; color: #0b3b3c; line-height: 1.6; }
+
+  /* Navigation bar */
+  nav { background: #0f5c5e; padding: 12px; display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; }
+  nav a { color: #ffe066; text-decoration: none; font-weight: bold; }
+  nav a:hover { color: #ffffff; }
+
+  /* Top banner */
+  header { background: #ffd43b; text-align: center; padding: 60px 16px; border-bottom: 5px solid #0f5c5e; }
+  header h1 { font-family: Georgia, serif; font-size: 2.6rem; color: #0b3b3c; }
+  header p { color: #0f5c5e; margin-top: 6px; font-weight: bold; }
+
+  section { max-width: 800px; margin: auto; padding: 36px 16px; }
+  h2 { font-family: Georgia, serif; color: #0f5c5e; border-bottom: 3px solid #ffd43b; margin-bottom: 16px; }
+
+  /* Special dishes */
+  .cards { display: flex; flex-wrap: wrap; gap: 14px; }
+  .card { flex: 1; min-width: 180px; background: #ffffff; border: 2px solid #0f5c5e; border-radius: 10px; padding: 16px; text-align: center; }
+  .card:hover { background: #fff6cc; }
+  .icon { font-size: 3rem; }
+
+  /* Menu table */
+  table { width: 100%; border-collapse: collapse; background: #ffffff; }
+  th, td { border: 1px solid #9fd0d1; padding: 10px; text-align: left; }
+  th { background: #0f5c5e; color: #ffe066; }
+  tr:nth-child(even) td { background: #e8f5f4; }
+
+  /* Booking form */
+  form { display: flex; flex-direction: column; gap: 6px; }
+  input, select { padding: 10px; font: inherit; background: #ffffff; color: #0b3b3c; border: 1.5px solid #0f5c5e; border-radius: 6px; }
+  button { margin-top: 10px; padding: 12px; font: inherit; background: #0f5c5e; color: #ffe066; font-weight: bold; border: none; border-radius: 6px; cursor: pointer; }
+  button:hover { background: #094345; }
+
+  footer { background: #0b3b3c; color: #ffe066; text-align: center; padding: 20px; }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#specials">Specials</a>
+  <a href="#menu">Menu</a>
+  <a href="#book">Book a table</a>
+</nav>
+
+<header id="home">
+  <h1>MBA chai wala</h1>
+  <p>tasty and tasty tea</p>
+</header>
+
+<section id="specials">
+  <h2>Today’s specials combos</h2>
+  <div class="cards">
+    <div class="card"><div class="icon">☕</div><h3>Tea + Samosa</h3><p>Crispy samosa with panner filling</p></div>
+    <div class="card"><div class="icon">☕+🫓</div><h3>Tea + bunmaska</h3><p>soft toasted bun with amul butter </p></div>
+    <div class="card"><div class="icon">☕+🍜</div><h3>Tea + Maggi</h3><p>Plain maggi,cheese maggi,vegies maggi</p></div>
+  </div>
+</section>
+
+<section id="menu">
+  <h2>Menu</h2>
+  <table>
+    <tr><th>Tea Type</th><th>Price</th></tr>
+    <tr><td>Kadak tea</td><td>₹30</td></tr>
+    <tr><td>Adrak tea</td><td>₹40</td></tr>
+    <tr><td>Masala tea</td><td>₹50</td></tr>
+    <tr><td>Elaichi tea</td><td>₹40</td></tr>
+    <tr><td>Herbal tea (without milk)</td><td>₹60</td></tr>
+  </table>
+</section>
+
+<section id="book">
+  <h2>Book a table</h2>
+  <form>
+    <label for="name">Your name</label>
+    <input type="text" id="name" required>
+
+    <label for="phone">Phone number</label>
+    <input type="tel" id="phone" pattern="[0-9]{10}" title="Enter 10 digits" required>
+
+    <label for="date">Date</label>
+    <input type="date" id="date" required>
+
+    <label for="people">Number of people</label>
+    <select id="people">
+      <option>1</option><option>2</option><option>3</option><option>4</option><option>5 or more</option>
+    </select>
+
+    <button type="submit">Book table</button>
+  </form>
+</section>
+
+<footer>
+  <p>Mba chaiwala | near ABES engineering college , Crossing ghaziabd | Open 5 AM to 10 PM</p>
+</footer>
+
+</body>
+</html>
